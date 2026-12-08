@@ -1,11 +1,14 @@
 """
 Fast Dolphin Daily News Digest
-Researches 7 general tech news stories + 3 IT/Engineering staffing news stories
-via the Claude API (with built-in web search), formats them as an HTML email,
-and sends via Gmail SMTP. Designed to run daily via GitHub Actions.
+Researches general tech news stories + IT/Engineering staffing news stories
+(see TECH_TARGET / STAFFING_TARGET) via the Claude API (with built-in web
+search), formats them as an HTML email, and sends via Gmail SMTP. Designed to
+run daily via GitHub Actions.
 
-Avoids repeating yesterday's headlines by reading/writing a small state file
-that gets committed back to the repo after each successful run.
+Never repeats a story: a rolling 30-day history (titles + source links) is
+read from / written to a small state file that gets committed back to the
+repo after each successful run. Candidates matching that history are rejected
+in code, regardless of what the model returns.
 """
 
 import os
@@ -13,7 +16,8 @@ import sys
 import json
 import re
 import smtplib
-from datetime import datetime
+from datetime import datetime, timedelta
+from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
@@ -60,8 +64,8 @@ SONNET_CACHE_WRITE_PRICE_PER_MTOK = 3.75
 WEB_SEARCH_PRICE_PER_SEARCH = 0.01  # $10 per 1,000 searches
 
 # Always deliver exactly this many verified stories — no visible gaps.
-TECH_TARGET = 5
-STAFFING_TARGET = 3
+TECH_TARGET = 4
+STAFFING_TARGET = 2
 # Haiku for the first attempts (cost efficiency). If Haiku struggles to
 # produce a clean, fully-sourced response within a few tries, we escalate
 # to Sonnet for the remaining attempts — Sonnet is more reliable at
@@ -81,22 +85,121 @@ MAX_ATTEMPTS = HAIKU_ATTEMPTS + SONNET_ATTEMPTS
 # State (avoids repeating yesterday's stories)
 # ---------------------------------------------------------------------------
 
-def load_previous_headlines():
-    if not os.path.exists(STATE_PATH):
-        return []
+# How many days of past stories the digest remembers and refuses to repeat.
+HISTORY_DAYS = 30
+
+# One-time seed: stories already known to have been repeated in past digests.
+# Added to the history the first time this version runs, so they are blocked
+# immediately instead of only after they appear once more. To block any other
+# story that keeps coming back, paste its headline here (or just wait: from
+# now on every story that is sent is remembered automatically).
+SEED_HEADLINES = [
+    "IBM Ends H-1B Visa Sponsorship for Consulting Division; 1,600 Workers Face December 31, 2026 Deadline",
+]
+
+STOPWORDS = {
+    "the", "and", "for", "with", "from", "that", "this", "its", "are", "was",
+    "has", "have", "had", "will", "new", "over", "into", "amid", "after",
+    "about", "than", "more", "says", "say", "plans", "plan", "could", "may",
+    "face", "faces", "how", "why", "what", "who", "their", "they", "out",
+    "all", "but", "not", "year", "years", "day", "week", "now", "also",
+}
+
+
+def normalize_url(url):
+    """Reduce a URL to host + path so the same article matches across
+    tracking parameters, http/https, www., and trailing slashes."""
     try:
-        with open(STATE_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        return data.get("headlines", [])
+        parsed = urlparse(url.strip())
+        host = parsed.netloc.lower()
+        if host.startswith("www."):
+            host = host[4:]
+        path = parsed.path.rstrip("/")
+        return f"{host}{path}"
     except Exception:
-        return []
+        return url.strip().lower()
 
 
-def save_state(headlines):
+def significant_tokens(text):
+    """Lowercase content words of a headline (stopwords and tiny words dropped)."""
+    words = re.findall(r"[a-z0-9]+(?:-[a-z0-9]+)*", (text or "").lower())
+    return {w for w in words if len(w) >= 3 and w not in STOPWORDS}
+
+
+def item_urls(item):
+    return {
+        normalize_url(s.get("url", ""))
+        for s in item.get("sources", [])
+        if isinstance(s, dict) and s.get("url", "").strip().startswith("http")
+    }
+
+
+def is_repeat(item, known_entries):
+    """
+    True if this candidate is the same story as anything already known —
+    either past digests (the 30-day history) or stories already accepted
+    earlier in this same run. Two checks, either one is enough:
+      1. It cites a source article URL that was already used.
+      2. Its headline shares most of its distinctive words with a known one
+         (catches the same event re-titled by a different outlet or angle).
+    """
+    urls = item_urls(item)
+    tokens = significant_tokens(item.get("title", ""))
+    for known in known_entries:
+        if urls and urls & set(known.get("urls", [])):
+            return True
+        known_tokens = significant_tokens(known.get("title", ""))
+        if not tokens or not known_tokens:
+            continue
+        overlap = len(tokens & known_tokens)
+        if overlap >= 3 and overlap / min(len(tokens), len(known_tokens)) >= 0.5:
+            return True
+    return False
+
+
+def to_entry(item, section, date_str):
+    return {
+        "date": date_str,
+        "section": section,
+        "title": item.get("title", ""),
+        "urls": sorted(item_urls(item)),
+    }
+
+
+def load_history(today_str):
+    """Load the rolling history, migrating the old single-day format and
+    applying the one-time seed. Entries older than HISTORY_DAYS are dropped."""
+    entries = []
+    if os.path.exists(STATE_PATH):
+        try:
+            with open(STATE_PATH, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if isinstance(data.get("history"), list):
+                entries = data["history"]
+            else:
+                # Old format: just yesterday's headlines. Keep them, and seed.
+                for title in data.get("headlines", []):
+                    entries.append({"date": today_str, "section": "", "title": title, "urls": []})
+                for title in SEED_HEADLINES:
+                    entries.append({"date": today_str, "section": "", "title": title, "urls": []})
+        except Exception as e:
+            print(f"Could not read state file ({e}); starting with seed only")
+    if not entries:
+        for title in SEED_HEADLINES:
+            entries.append({"date": today_str, "section": "", "title": title, "urls": []})
+
+    cutoff = (datetime.strptime(today_str, "%Y-%m-%d") - timedelta(days=HISTORY_DAYS)).strftime("%Y-%m-%d")
+    return [e for e in entries if e.get("date", today_str) >= cutoff]
+
+
+def save_history(history, tech_news, staffing_news, today_str):
+    """Add today's stories to the history and write it back to the state file."""
+    new_entries = [to_entry(i, "tech", today_str) for i in tech_news]
+    new_entries += [to_entry(i, "staffing", today_str) for i in staffing_news]
     os.makedirs(os.path.dirname(STATE_PATH), exist_ok=True)
     with open(STATE_PATH, "w", encoding="utf-8") as f:
         json.dump(
-            {"headlines": headlines, "saved_at": datetime.utcnow().isoformat()},
+            {"history": history + new_entries, "saved_at": datetime.utcnow().isoformat()},
             f,
             indent=2,
         )
@@ -106,8 +209,10 @@ def save_state(headlines):
 # Claude API call
 # ---------------------------------------------------------------------------
 
-def build_prompt(prev_headlines, et_date_str, n_tech, n_staffing, exclude_titles=None):
-    prev_block = "\n".join(f"- {h}" for h in prev_headlines) or "(none)"
+def build_prompt(history, et_date_str, n_tech, n_staffing, exclude_titles=None):
+    prev_block = "\n".join(
+        f"- [{e.get('date', '')}] {e.get('title', '')}" for e in history
+    ) or "(none)"
 
     exclude_block = ""
     if exclude_titles:
@@ -187,9 +292,14 @@ TASK:
    just restates "continued scrutiny" or "heightened crackdown." Rotate to a
    different theme instead.
 
-3. Do NOT repeat any of the following headlines already covered in the previous digest,
-   unless there has been a genuinely new, significant development — in that case, focus
-   the summary specifically on what's new:
+3. NEVER REPEAT A STORY. The headlines below were already sent in the last 30 days.
+   Do not select any story about the same underlying event as any of them — not even
+   with a different headline, a different publication, a different angle, or a
+   follow-up update. "Same event" means the same company announcement, the same
+   policy or executive order, the same court ruling, the same layoffs, the same
+   product launch, the same report or study. Before choosing each story, compare it
+   against this whole list; if it is about the same thing as any line here, discard
+   it and find a different story. Fresh, unrelated stories only:
 {prev_block}{exclude_block}
 
 4. For each item, write:
@@ -311,17 +421,18 @@ def filter_unsourced(items):
     return [item for item in items if has_valid_source(item)]
 
 
-def gather_verified_stories(prev_headlines, et_date_str):
+def gather_verified_stories(history, et_date_str):
     """
     Repeatedly query Claude until we have exactly TECH_TARGET tech stories
-    and STAFFING_TARGET staffing stories, each with a real source link.
-    Unsourced candidates are silently discarded and replaced — this is an
-    internal implementation detail, invisible in the final email.
+    and STAFFING_TARGET staffing stories, each with a real source link and
+    none repeating anything from the 30-day history (or each other).
+    Unsourced or repeated candidates are silently discarded and replaced —
+    this is an internal implementation detail, invisible in the final email.
     """
     tech_items = []
     staffing_items = []
     total_cost = 0.0
-    seen_titles_lower = set()
+    rejected_repeats = []  # titles rejected as repeats; shown to the model on retries
 
     for attempt in range(1, MAX_ATTEMPTS + 1):
         n_tech_needed = TECH_TARGET - len(tech_items)
@@ -333,11 +444,12 @@ def gather_verified_stories(prev_headlines, et_date_str):
         # candidates will inevitably get filtered out for lacking a link.
         buffer = 3 if attempt == 1 else 2
         n_tech_request = n_tech_needed + buffer if n_tech_needed > 0 else 0
-        n_staffing_request = n_staffing_needed + (2 if attempt == 1 else 1) if n_staffing_needed > 0 else 0
+        n_staffing_request = n_staffing_needed + (3 if attempt == 1 else 2) if n_staffing_needed > 0 else 0
 
         exclude_titles = [item.get("title", "") for item in (tech_items + staffing_items)]
+        exclude_titles += rejected_repeats
         prompt = build_prompt(
-            prev_headlines, et_date_str, n_tech_request, n_staffing_request, exclude_titles
+            history, et_date_str, n_tech_request, n_staffing_request, exclude_titles
         )
 
         model = MODEL_HAIKU if attempt <= HAIKU_ATTEMPTS else MODEL_SONNET
@@ -356,17 +468,27 @@ def gather_verified_stories(prev_headlines, et_date_str):
         new_tech = filter_unsourced(data.get("tech_news", []))
         new_staffing = filter_unsourced(data.get("staffing_news", []))
 
-        for item in new_tech:
-            title_key = item.get("title", "").strip().lower()
-            if title_key and title_key not in seen_titles_lower and len(tech_items) < TECH_TARGET:
-                tech_items.append(item)
-                seen_titles_lower.add(title_key)
-
-        for item in new_staffing:
-            title_key = item.get("title", "").strip().lower()
-            if title_key and title_key not in seen_titles_lower and len(staffing_items) < STAFFING_TARGET:
-                staffing_items.append(item)
-                seen_titles_lower.add(title_key)
+        for section, candidates, accepted, target in (
+            ("tech", new_tech, tech_items, TECH_TARGET),
+            ("staffing", new_staffing, staffing_items, STAFFING_TARGET),
+        ):
+            for item in candidates:
+                if len(accepted) >= target:
+                    break
+                title = item.get("title", "").strip()
+                if not title:
+                    continue
+                # Known = 30-day history + everything accepted so far this run
+                # (so two articles about the same event can't both get in today).
+                known = history + [
+                    {"title": i.get("title", ""), "urls": sorted(item_urls(i))}
+                    for i in (tech_items + staffing_items)
+                ]
+                if is_repeat(item, known):
+                    print(f"Rejected repeat ({section}): {title}")
+                    rejected_repeats.append(title)
+                    continue
+                accepted.append(item)
 
     return tech_items[:TECH_TARGET], staffing_items[:STAFFING_TARGET], total_cost
 
@@ -477,9 +599,11 @@ def main():
     et_now = datetime.now(ZoneInfo("America/New_York"))
     et_date_str = et_now.strftime("%B %d, %Y")
 
-    prev_headlines = load_previous_headlines()
+    today_str = et_now.strftime("%Y-%m-%d")
+    history = load_history(today_str)
+    print(f"Loaded {len(history)} stories from the last {HISTORY_DAYS} days of history")
 
-    tech_news, staffing_news, cost = gather_verified_stories(prev_headlines, et_date_str)
+    tech_news, staffing_news, cost = gather_verified_stories(history, et_date_str)
     print(f"Final count: {len(tech_news)} tech, {len(staffing_news)} staffing stories")
     print(f"Actual API cost for this run: ${cost:.4f}")
 
@@ -501,8 +625,7 @@ def main():
     send_email(subject, html_body)
     print(f"Sent digest to {', '.join(RECIPIENTS)} (+ {len(BCC_RECIPIENTS)} bcc)")
 
-    all_titles = [item.get("title", "") for item in (tech_news + staffing_news)]
-    save_state(all_titles)
+    save_history(history, tech_news, staffing_news, today_str)
 
 
 if __name__ == "__main__":
