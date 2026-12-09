@@ -1,13 +1,111 @@
 {
-  "headlines": [
-    "European Commission Designates AWS and Azure as First Cloud Gatekeepers Under Digital Markets Act",
-    "Samsung Nears $15 Billion Acquisition of AI Data Center Cooling Specialist Modexus",
-    "TeamViewer Discloses Critical CVSS 10.0 Remote Code Execution Vulnerability in Client Software",
-    "Nvidia, OpenAI, and Microsoft Form Interoperable Context Consortium for AI Agents",
-    "Accenture Terminates Americas CEO John Walsh Following Undisclosed Employee Relationship",
-    "IBM Ends H-1B Visa Sponsorship for Most Consulting Roles by December 31, 2026",
-    "Information-Industry Layoffs Hit 74,000 in October as Year-End Tech Exits Test H-1B Grace Period",
-    "Latin America Tech Job Postings Surge with 17,675 Active IT Roles and Strong Regional Growth"
+  "history": [
+    {
+      "date": "2026-12-09",
+      "section": "",
+      "title": "European Commission Designates AWS and Azure as First Cloud Gatekeepers Under Digital Markets Act",
+      "urls": []
+    },
+    {
+      "date": "2026-12-09",
+      "section": "",
+      "title": "Samsung Nears $15 Billion Acquisition of AI Data Center Cooling Specialist Modexus",
+      "urls": []
+    },
+    {
+      "date": "2026-12-09",
+      "section": "",
+      "title": "TeamViewer Discloses Critical CVSS 10.0 Remote Code Execution Vulnerability in Client Software",
+      "urls": []
+    },
+    {
+      "date": "2026-12-09",
+      "section": "",
+      "title": "Nvidia, OpenAI, and Microsoft Form Interoperable Context Consortium for AI Agents",
+      "urls": []
+    },
+    {
+      "date": "2026-12-09",
+      "section": "",
+      "title": "Accenture Terminates Americas CEO John Walsh Following Undisclosed Employee Relationship",
+      "urls": []
+    },
+    {
+      "date": "2026-12-09",
+      "section": "",
+      "title": "IBM Ends H-1B Visa Sponsorship for Most Consulting Roles by December 31, 2026",
+      "urls": []
+    },
+    {
+      "date": "2026-12-09",
+      "section": "",
+      "title": "Information-Industry Layoffs Hit 74,000 in October as Year-End Tech Exits Test H-1B Grace Period",
+      "urls": []
+    },
+    {
+      "date": "2026-12-09",
+      "section": "",
+      "title": "Latin America Tech Job Postings Surge with 17,675 Active IT Roles and Strong Regional Growth",
+      "urls": []
+    },
+    {
+      "date": "2026-12-09",
+      "section": "",
+      "title": "IBM Ends H-1B Visa Sponsorship for Consulting Division; 1,600 Workers Face December 31, 2026 Deadline",
+      "urls": []
+    },
+    {
+      "date": "2026-12-09",
+      "section": "tech",
+      "title": "AMD Acquires Robotec.ai to Expand Physical AI Stack for Robotics and Autonomous Vehicles",
+      "urls": [
+        "i10x.ai/news/amd-acquires-robotec-ai-robotics-simulation-physical-ai",
+        "techstrong.ai/ai-at-the-edge/robotics/amd-acquires-robotics-simulation-startup-robotec-ai-to-expand-physical-ai-stack"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "section": "tech",
+      "title": "SAP December 2026 Patch Day Fixes 61 Vulnerabilities Including Two CVSS 10.0 Flaws",
+      "urls": [
+        "bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway",
+        "cyber.hendryadrian.com/article/21102/sap-fixes-61-vulnerabilities-in-december-2026-patch-release"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "section": "tech",
+      "title": "Microsoft December 2026 Patch Tuesday Addresses Record-Breaking 1,541 Vulnerabilities",
+      "urls": [
+        "bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days",
+        "petri.com/microsoft-december-2026-patch-tuesday-updates"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "section": "tech",
+      "title": "Verizon Agrees to Acquire Fidium for $6.5 Billion to Expand Fiber Network Footprint",
+      "urls": [
+        "bbcmag.com/verizon-announces-plans-to-acquire-fidium-for-6-5-billion",
+        "lightreading.com/fttx/verizon-splashes-6-5b-on-fidium-and-1-5b-on-array-spectrum"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "section": "staffing",
+      "title": "US Staffing Hours Up 13% Year-over-Year; IT Staffing Up 4% in Week Ending November 28",
+      "urls": [
+        "staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-8-2026"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "section": "staffing",
+      "title": "Staffing Executives Increase Technology Investment Priority; 84% Plan Automation Spending in Next Year",
+      "urls": [
+        "staffingindustry.com/news/global-daily-news/staffing-execs-bet-big-on-tech-in-2026"
+      ]
+    }
   ],
-  "saved_at": "2026-12-08T19:28:49.384041"
+  "saved_at": "2026-12-09T22:20:15.486150"
 }
