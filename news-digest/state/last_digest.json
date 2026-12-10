@@ -105,7 +105,58 @@
       "urls": [
         "staffingindustry.com/news/global-daily-news/staffing-execs-bet-big-on-tech-in-2026"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "section": "tech",
+      "title": "Amazon Secures 70+ Rocket Launches with Eric Schmidt's Relativity Space for Leo Satellite Constellation",
+      "urls": [
+        "finance.yahoo.com/news/amazon-books-least-28-rocket-151137534.html",
+        "gurufocus.com/news/9250408/amazon-amzn-signs-relativity-space-deal-for-70-rocket-launches-to-expand-leo-network"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "section": "tech",
+      "title": "Kubernetes Security Committee Discloses Two High-Severity Vulnerabilities in Control Plane Components",
+      "urls": [
+        "gbhackers.com/kubernetes-vulnerabilities-2"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "section": "tech",
+      "title": "Salesforce Raises Full-Year Revenue Guidance; AI Product Adoption Accelerates Amid Pricing Model Shift",
+      "urls": [
+        "ng.investing.com/news/stock-market-news/salesforce-at-barclays-tech-conference-ai-push-lifts-growth-plan-93CH-2855084",
+        "seekingalpha.com/article/4976836-salesforce-inc-crm-presents-at-barclays-24th-annual-global-technology-conference-transcript"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "section": "tech",
+      "title": "Spotify Lays Off 400 Employees (5% of Workforce) in Restructuring to Accelerate Decision-Making",
+      "urls": [
+        "kron4.com/news/technology-ai/spotify-announces-hundreds-of-job-cuts-in-latest-tech-layoffs",
+        "techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "section": "staffing",
+      "title": "Labor Department Suspends PERM Processing for Kroger Over Layoffs While Filing H-1B Visas",
+      "urls": [
+        "theintelligent.us/economy/2026/labor-department-suspends-perm-processing-kroger-over-layoffs-and-foreign-labor"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "section": "staffing",
+      "title": "DOL Finalizes H-1B Wage Rule, Raising Minimums to 88th Percentile; Affects H-1B1, E-3, and Green Card Categories",
+      "urls": [
+        "tldrdailynews.com/news/nation/policy/dol-finalizes-h-1b-wage-rule-raising-minimums-to-88th-percentile-9ygr8ip5-o"
+      ]
     }
   ],
-  "saved_at": "2026-12-09T22:20:15.486150"
+  "saved_at": "2026-12-10T23:59:30.362297"
 }
