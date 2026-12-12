@@ -156,7 +156,59 @@
       "urls": [
         "tldrdailynews.com/news/nation/policy/dol-finalizes-h-1b-wage-rule-raising-minimums-to-88th-percentile-9ygr8ip5-o"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "section": "tech",
+      "title": "TSMC November Revenue Hits 63.5% Year-on-Year Growth, Best Month Ever",
+      "urls": [
+        "focustaiwan.tw/business/202612100011",
+        "hwbusters.com/news/tsmc-posts-its-best-november-ever-at-nt561-9-billion-up-63-5-as-ai-orders-keep-coming"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "section": "tech",
+      "title": "Critical ASP.NET Vulnerability NemesIIS (CVE-2026-142748) Faces Active Exploitation",
+      "urls": [
+        "forbes.com/sites/daveywinder/2026/12/11/microsoft-nemesiis-apply-emergency-updates-now-what-you-need-to-know",
+        "thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "section": "tech",
+      "title": "HashiCorp Suspends HCP Terraform Service After Security Breach",
+      "urls": [
+        "cybersecuritynews.com/hashicorp-hcp-terraform-cloud",
+        "helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "section": "tech",
+      "title": "Nvidia CEO Jensen Huang Faces Third Congressional Hearing on China Chip Diversion",
+      "urls": [
+        "cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+        "techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "section": "staffing",
+      "title": "Microsoft Cuts Additional Employees in December Restructuring",
+      "urls": [
+        "tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-142610830.html"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "section": "staffing",
+      "title": "OfferUp Cuts 22% of Workforce to Achieve Profitability",
+      "urls": [
+        "tech.co/news/tech-companies-layoffs"
+      ]
     }
   ],
-  "saved_at": "2026-12-10T23:59:30.362297"
+  "saved_at": "2026-12-12T00:25:03.951545"
 }
