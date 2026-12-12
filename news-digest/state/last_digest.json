@@ -208,7 +208,60 @@
       "urls": [
         "tech.co/news/tech-companies-layoffs"
       ]
+    },
+    {
+      "date": "2026-12-12",
+      "section": "tech",
+      "title": "OpenAI Launches GPT-6.3 Astra with Native Audio and Video Processing",
+      "urls": [
+        "aitoolly.com/ai-news/2026-12-12",
+        "newsletter.guruchahal.com/p/weekly-technology-digest-december-025"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "section": "tech",
+      "title": "GitHub Copilot Integrates GPT-6.3 Astra; Releases Decision Models in Public Preview",
+      "urls": [
+        "releasebot.io/updates/github",
+        "windowsforum.com/news/github-copilot-decision-models-enter-public-preview-for-sdk-and-headless-cli-automation.456663"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "section": "tech",
+      "title": "Spring Framework and Spring Boot Release Major Updates Supporting Java 25",
+      "urls": [
+        "blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership",
+        "codejava.net/frameworks/spring/spring-framework-version-history"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "section": "tech",
+      "title": "Android Studio Rabbit 3 Stable Release and Stingray 1 Canary Updates",
+      "urls": [
+        "androidstudio.googleblog.com/2026/12/android-studio-rabbit-3-now-available.html",
+        "androidstudio.googleblog.com/2026/12/android-studio-stingray-1-canary-6-now.html"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "section": "staffing",
+      "title": "India's Top IT Services Firms Hit 17-Year Low in H-1B Approvals Amid Rising Costs and Scrutiny",
+      "urls": [
+        "americanbazaaronline.com/2026/12/01/h-1b-approvals-for-indias-top-it-firms-hit-lowest-level-in-17-years-infosys-rises-47-493515"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "section": "staffing",
+      "title": "Latin America IT Staffing Market Accelerates Amid H-1B Cost and Visa Delays",
+      "urls": [
+        "alcor.com/nearshore-outsourcing-latin-america",
+        "fastdolphin.com/blog/latin-america-it-staffing-market-growth"
+      ]
     }
   ],
-  "saved_at": "2026-12-12T00:25:03.951545"
+  "saved_at": "2026-12-12T23:02:09.267507"
 }
