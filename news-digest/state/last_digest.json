@@ -261,7 +261,58 @@
         "alcor.com/nearshore-outsourcing-latin-america",
         "fastdolphin.com/blog/latin-america-it-staffing-market-growth"
       ]
+    },
+    {
+      "date": "2026-12-13",
+      "section": "tech",
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in May 2026 Breach of 4,300 Internal Repositories",
+      "urls": [
+        "bwpeople.in/article/github-confirms-breach-of-4-300-internal-repositories-637973",
+        "thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "section": "tech",
+      "title": "Maryland Governor Declares State of Emergency After AI-Driven Cyberattacks Disable Unemployment System",
+      "urls": [
+        "governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+        "usnews.com/news/top-news/articles/2026-12-11/maryland-governor-declares-state-of-emergency-amid-cyberattacks-on-unemployment-insurance-system"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "section": "tech",
+      "title": "LangChain Raises $300 Million Series C at $3 Billion Valuation to Scale AI Agent Framework",
+      "urls": [
+        "dailyai.report/archive/2026-12-12"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "section": "tech",
+      "title": "Samsung Electronics Announces 10,000 Job Cuts in Device eXperience Division Amid Profitability Pressures",
+      "urls": [
+        "gurufocus.com/news/9233808/samsung-electronics-005930-weighs-about-10000-dx-division-job-cuts"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "section": "staffing",
+      "title": "Tech Salary Growth Stalls Overall While AI-Specialized Roles Command 7-9% Increases",
+      "urls": [
+        "kellyservices.com/press-releases/motion-recruitment-releases-2026-tech-salary-guide",
+        "staffingindustry.com/news/global-daily-news/us-tech-salaries-up-08-over-year-motion-recruitment"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "section": "staffing",
+      "title": "Remote Tech Jobs Drop to Lowest on Record at 14% of Open Positions; Bay Area Hiring Surges",
+      "urls": [
+        "lennysnewsletter.com/p/state-of-the-tech-job-market-late"
+      ]
     }
   ],
-  "saved_at": "2026-12-12T23:02:09.267507"
+  "saved_at": "2026-12-13T22:46:12.457925"
 }
