@@ -312,7 +312,59 @@
       "urls": [
         "lennysnewsletter.com/p/state-of-the-tech-job-market-late"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "section": "tech",
+      "title": "Broadcom Reports Record Q4 AI Revenue, Guides to $38.7B with Four Frontier Model Customers in FY2027",
+      "urls": [
+        "fool.com/investing/2026/12/14/prediction-this-will-be-broadcom-s-stock-price-in-2027-after-its-phenomenal-q4-results",
+        "fool.com/investing/2026/12/14/will-broadcom-stock-rejoin-the-usd2-trillion-club-in-2027"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "section": "tech",
+      "title": "DeepSeek Releases V4.1-Flash-1214 with Autonomous Desktop Control and Long-Horizon Agent Support",
+      "urls": [
+        "sqmagazine.co.uk/deepseek-v4-1-flash-1214-computer-use",
+        "venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "section": "tech",
+      "title": "Microsoft Azure Storage Outage Disrupts Multi-Region Infrastructure for 11 Hours",
+      "urls": [
+        "cybersecuritynews.com/microsoft-azure-services-outage",
+        "finance.yahoo.com/news/microsoft-restores-azure-storage-multi-113418553.html"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "section": "tech",
+      "title": "Microsoft 365 Services Hit by West Europe Azure Front Door Networking Failure",
+      "urls": [
+        "scworld.com/brief/microsoft-investigates-new-outage-affecting-365-services",
+        "techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "section": "staffing",
+      "title": "Report: 54,000 U.S. Employers Heavily Dependent on H-1B Visa Talent; NFAP Tracks Approval Trends",
+      "urls": [
+        "thehansindia.com/news/international/54000-american-employers-too-reliant-on-h1b-visa-talent-1151285"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "section": "staffing",
+      "title": "DHS Implements Wage-Weighted H-1B Lottery System; Selection Criteria Shift to Prioritize Higher-Paid Roles",
+      "urls": [
+        "natlawreview.com/article/what-employers-need-know-about-new-wage-weighted-h1b-visa-lottery-system"
+      ]
     }
   ],
-  "saved_at": "2026-12-13T22:46:12.457925"
+  "saved_at": "2026-12-15T03:29:53.298556"
 }
