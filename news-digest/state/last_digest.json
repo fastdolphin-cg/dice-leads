@@ -414,7 +414,66 @@
       "urls": [
         "api.finexus.net/api/news/events/ced081b7-be52-441a-b20a-cb7fdfc15714/html"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "section": "tech",
+      "title": "TSMC Selects Brazos County, Texas for $22.6 Billion Semiconductor Manufacturing Campus",
+      "urls": [
+        "bicmagazine.com/departments/AI-Infrastructure/tsmc-texas-ai-chip-campus",
+        "electronicsweekly.com/news/business/tsmc-chooses-brazos-texas-for-22-6bn-fab-site-2026-12",
+        "qz.com/tsmc-brazos-county-texas-chip-campus-121626"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "section": "tech",
+      "title": "STMicroelectronics Signs Multibillion-Dollar AWS Laser Chip Supply Deal",
+      "urls": [
+        "globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html",
+        "live.euronext.com/en/financial-news/stmicroelectronics-strikes-multibillion-dollar-amazon-deal-ai-data-centre-laser",
+        "stockanalysis.com/news/stmicro-amazon-laser-chip-deal-warrants"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "section": "tech",
+      "title": "Oracle to Refund $13.3 Billion in Cloud Contracts Due to US China Export Restrictions",
+      "urls": [
+        "chipdispatch.com/articles/oracle-to-refund-13-3-billion-after-u-s-chip-rules-hit-cloud-deals",
+        "dailyaibrief.com/news/oracle-refund-13-3-billion-customers-us-chip-rule-n1tIBvwb",
+        "gurufocus.com/news/9259080/oracle-orcl-to-refund-133b-in-prepayments-after-us-china-chip-curbs"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "section": "tech",
+      "title": "Nvidia Suspends China Shipments of Export-Compliant AI Chips Amid Regulatory Scrutiny",
+      "urls": [
+        "gurufocus.com/news/9257551/nvidia-stocks-fall-269-after-reuters-reports-halt-to-chinacompliant-ai-chip-shipments",
+        "stl.news/stock-market-today-update-december-15-2026-1230-am-et",
+        "thecoinrepublic.com/2026/12/15/nvidia-stock-slides-amid-reported-china-shipment-pause-whats-next"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "section": "staffing",
+      "title": "CompTIA Survey: 72% of Companies Plan to Increase IT Support Staffing Despite AI Pressures",
+      "urls": [
+        "dailyaibrief.com/news/comptia-survey-it-support-hiring-ai-EeArodux",
+        "finance.yahoo.com/technology/ai/articles/ai-adoption-boost-demand-support-133500607.html",
+        "prnewswire.com/news-releases/ai-adoption-to-boost-demand-for-it-support-comptia-research-shows-302968884.html"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "section": "staffing",
+      "title": "US IT Staffing Demand Remains Solid: 6% Year-over-Year Growth in Mid-December",
+      "urls": [
+        "staffingindustry.com/news/global-daily-news",
+        "staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-15-2026"
+      ]
     }
   ],
-  "saved_at": "2026-12-16T02:54:32.412433"
+  "saved_at": "2026-12-16T17:54:50.574103"
 }
