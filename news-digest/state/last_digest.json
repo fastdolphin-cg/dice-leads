@@ -473,7 +473,57 @@
         "staffingindustry.com/news/global-daily-news",
         "staffingindustry.com/research/research-reports/americas/sia-bullhorn-staffing-indicator-december-15-2026"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "section": "tech",
+      "title": "Qualcomm Completes Acquisition of Automated Driving Technology Firm aiMotive from Stellantis",
+      "urls": [
+        "engtechnica.com/qualcomm-acquires-aimotive-to-expand-automated-driving-capabilities",
+        "finance.yahoo.com/technology/ai/articles/qualcomm-wraps-acquisition-aimotive-stellantis-125629703.html"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "section": "tech",
+      "title": "GitHub Copilot Now Generally Available in Xcode with Code Review Enhancements",
+      "urls": [
+        "blog.github.com",
+        "blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "section": "tech",
+      "title": "Microsoft Closes Voluntary Employee Exit Program for 60,000 U.S. Employees",
+      "urls": [
+        "kuow.org/technology/2026-12-16/microsofts-voluntary-employee-exit-deal-comes-to-a-close"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "section": "tech",
+      "title": "Apple and Micron Announce Expanded Multi-Year Partnership for Domestic Semiconductor Memory Manufacturing",
+      "urls": [
+        "theverardogroup.substack.com/p/tvg-daily-brief-16-dec-2026"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "section": "staffing",
+      "title": "ANSR Publishes Nearshore IT Services Guidance for Enterprises Evaluating Team Ownership Models",
+      "urls": [
+        "globenewswire.com/news-release/2026/12/16/3422940/0/en/ansr-publishes-guidance-on-nearshore-it-services.html"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "section": "staffing",
+      "title": "Microsoft Faces H-1B Sponsorship Scrutiny; High-Skill Worker Visa Costs and Approvals Under Pressure",
+      "urls": [
+        "klaskolaw.com/december-2026"
+      ]
     }
   ],
-  "saved_at": "2026-12-16T17:54:50.574103"
+  "saved_at": "2026-12-17T14:13:40.991565"
 }
