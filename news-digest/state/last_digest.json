@@ -523,7 +523,57 @@
       "urls": [
         "klaskolaw.com/december-2026"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "section": "tech",
+      "title": "Google Settles FTC Privacy Case for $1 Billion, Allows Schools to Disable AI Search Features",
+      "urls": [
+        "nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970",
+        "therundown.ai/news/google-schools-search-ai-off-switch-ftc-settlement"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "section": "tech",
+      "title": "Samsung Triples U.S. Chip Investment to $133 Billion, Adds Three New Texas Fabs",
+      "urls": [
+        "ca.investing.com/news/stock-market-news/samsung-to-expand-texas-chip-investment-to-133-billion-add-three-more-plants-5018036",
+        "cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "section": "tech",
+      "title": "JumpCloud Announces Major 2026 Achievements in Enterprise IT Management and AI Agent Governance",
+      "urls": [
+        "finance.yahoo.com/news/jumpcloud-2026-recap-advancing-secure-154200143.html"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "section": "tech",
+      "title": "Four States Sue OpenAI, Anthropic, Meta, and Others Over High-Risk AI Model Development and Safety",
+      "urls": [
+        "aienews.org/digest/2026-12-17"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "section": "staffing",
+      "title": "H-1B Worker Sues Iowa Staffing Firm for Alleged Trafficking, Wage Theft, and Visa Sponsorship Abuse",
+      "urls": [
+        "particle.news/story/h-1b-worker-sues-iowa-staffing-firm-alleges-trafficking-and-wage-theft"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "section": "staffing",
+      "title": "DHS Announces New Prevailing Wage Requirements for H-1B and Related Visa Categories",
+      "urls": [
+        "crownworldmobility.com/insights/immigration-weekly-update-december-17-2026-2"
+      ]
     }
   ],
-  "saved_at": "2026-12-17T14:13:40.991565"
+  "saved_at": "2026-12-18T13:46:53.990007"
 }
