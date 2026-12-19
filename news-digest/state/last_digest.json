@@ -573,7 +573,58 @@
       "urls": [
         "crownworldmobility.com/insights/immigration-weekly-update-december-17-2026-2"
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "section": "tech",
+      "title": "Microsoft Accelerates Post-Quantum Cryptography Deadline to End of 2027",
+      "urls": [
+        "cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation",
+        "thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "section": "tech",
+      "title": "Rackspace Shuts Down Spot Kubernetes Platform Following Security Breach",
+      "urls": [
+        "atlabyte.com/en/news/rackspace-is-closing-its-spot-cloud-platform-after-kubernetes-breach",
+        "bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "section": "tech",
+      "title": "Salesforce Introduces Agent Identity and Agent Memory for Enterprise AI Governance",
+      "urls": [
+        "salesforce.com/uk/news/stories/agent-identity-business-context",
+        "unite.ai/salesforce-introduces-agent-identity-and-agent-memory-for-enterprises"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "section": "tech",
+      "title": "AWS CloudWatch Logs Adds OpenTelemetry Protocol Support for Enhanced Observability",
+      "urls": [
+        "dev.to/aws-builders/weekly-aws-serverless-roundup-dec-12-18-2026-2779"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "section": "staffing",
+      "title": "IBM Cuts 230 Jobs in Costa Rica Amid Global Restructuring",
+      "urls": [
+        "finance.yahoo.com/markets/stocks/articles/ibm-layoffs-alert-know-ibm-213236201.html"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "section": "staffing",
+      "title": "ML Talent 2026 AI Engineering Year-End Report: 22.8% US Compensation Premium for Senior AI Engineers",
+      "urls": [
+        "stablecoininsider.org/ml-talent-2026-ai-engineering-year-end-report"
+      ]
     }
   ],
-  "saved_at": "2026-12-18T13:46:53.990007"
+  "saved_at": "2026-12-19T13:07:56.840528"
 }
