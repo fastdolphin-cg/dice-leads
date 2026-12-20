@@ -624,7 +624,61 @@
       "urls": [
         "stablecoininsider.org/ml-talent-2026-ai-engineering-year-end-report"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "section": "tech",
+      "title": "ServiceNow Patches Critical CVSS 9.3 Sandbox Escape in AI Platform After Limited Exploitation",
+      "urls": [
+        "aiweekly.co/alerts/servicenow-patches-critical-ai-platform-flaw-cites-limited-exploits",
+        "ionix.io/threat-center/cve-2026-138442"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "section": "tech",
+      "title": "Databricks Raises $4 Billion at $236 Billion Valuation; Crosses $8 Billion Revenue Run-Rate with 70%+ YoY Growth",
+      "urls": [
+        "axios.com/pro/enterprise-software-deals/2026/12/19/enterprise-software-deals-databricks-palo-alto",
+        "databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "section": "tech",
+      "title": "CarMax Cuts Call Center Staff 70% with AI Handling 100% of Inbound Calls",
+      "urls": [
+        "aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900",
+        "riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "section": "tech",
+      "title": "Microsoft Dynamics 365 Business Central Expense Agent Reaches General Availability with AI-Driven Policy Checks and Travel Preapproval",
+      "urls": [
+        "datastudios.org/post/business-central-expense-agent-generally-available-copilot-credits-cost",
+        "erpsoftwareblog.com/2026/12/business-central-expense-management-an-improved-way-to-handle-receipts-and-reimbursements",
+        "thinkaboutit.be/2026/12/quick-tip-the-business-central-expense-agent-is-now-generally-available",
+        "windowsforum.com/news/dynamics-365-business-central-expense-agent-launches-ahead-of-copilot-credit-billing-change.457470"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "section": "staffing",
+      "title": "Six Tech Companies File WARN Notices Covering 10,292 Layoffs; Meta and Amazon Account for 77%",
+      "urls": [
+        "fourweekmba.com/ai-daily-roundup-19-dec-2026-layoff-filings"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "section": "staffing",
+      "title": "Tech Sector Layoffs Hit 226,000+ Workers in 2026 as Year Ends; Daily Rate Exceeds 2025 Average",
+      "urls": [
+        "trueup.io/layoffs"
+      ]
     }
   ],
-  "saved_at": "2026-12-19T13:07:56.840528"
+  "saved_at": "2026-12-20T13:15:10.307242"
 }
