@@ -678,7 +678,62 @@
       "urls": [
         "trueup.io/layoffs"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "section": "tech",
+      "title": "US Senate Unanimously Passes AI Chip Export Control Legislation; Commerce Adds 47 Entities to Blacklist",
+      "urls": [
+        "cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+        "wfbnews.com/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns-engadget"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "section": "tech",
+      "title": "Siemens Launches Mendix Headless Development with AI Agent Support; Public Beta December 18",
+      "urls": [
+        "engineering.com/siemens-adds-headless-development-to-mendix",
+        "news.siemens.com/en-us/siemens-mendix-headless"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "section": "tech",
+      "title": "Red Hat Launches No-Cost Post-Quantum Cryptography Readiness Review for Enterprise Cloud Infrastructure",
+      "urls": [
+        "helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review",
+        "redhat.com/en/about/press-releases/red-hat-launches-no-cost-post-quantum-cryptography-readiness-review-helping-organizations-assess-emerging-quantum-threats"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "section": "tech",
+      "title": "Global Tech Layoffs Exceed 165,000 in 2026 as Companies Redirect Spending to AI Infrastructure",
+      "urls": [
+        "communicationstoday.co.in/global-tech-layoffs-top-165000-in-2026-as-firms-redirect-spending-to-ai",
+        "newsbytesapp.com/news/business/tech-companies-cut-165000-jobs-as-ai-investments-rise/tldr"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "section": "staffing",
+      "title": "CGI Proposes \u20ac1 Billion Acquisition of French Digital Services Firm Aubay; 9,500 Professionals to Join European Operations",
+      "urls": [
+        "guelph.ctvnews.ca/business/article/cgi-signs-deal-to-acquire-european-firm-aubay-valued-at-about-one-billion-euros",
+        "staffingindustry.com/news/global-daily-news/cgi-proposes-acquisition-of-french-digital-services-firm-aubay"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "section": "staffing",
+      "title": "US Labor Department Finalizes H-1B Wage Rule Raising Prevailing Wage Floors to 88th Percentile; Rules Effective February 2027",
+      "urls": [
+        "bloomberg.com/news/articles/2026-12-11/us-firms-face-higher-costs-as-new-rules-hike-h-1b-workers-wages",
+        "boundless.com/blog/boundless-weekly-immigration-news"
+      ]
     }
   ],
-  "saved_at": "2026-12-20T13:15:10.307242"
+  "saved_at": "2026-12-21T16:48:53.476485"
 }
