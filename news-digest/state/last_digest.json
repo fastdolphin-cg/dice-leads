@@ -733,7 +733,59 @@
         "bloomberg.com/news/articles/2026-12-11/us-firms-face-higher-costs-as-new-rules-hike-h-1b-workers-wages",
         "boundless.com/blog/boundless-weekly-immigration-news"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "section": "tech",
+      "title": "Congress Passes AI Chip Export Controls 331-0, Sending Bill to Trump",
+      "urls": [
+        "casrai.org/news/china-vows-countermeasures-us-export-controls-modernization-act-2026",
+        "thecodew.com/2026/12/daily-tech-briefing-december-22-2026.html"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "section": "tech",
+      "title": "AWS Prepares to Open Offices in Panama with AWS Outposts for Regional Cloud Expansion",
+      "urls": [
+        "bnamericas.com/en/news/with-state-cloud-under-way-aws-prepares-to-open-in-panama"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "section": "tech",
+      "title": "Entry-Level Tech Hiring Shows Significant Decline as AI Adoption Accelerates, New Studies Show",
+      "urls": [
+        "business-standard.com/world-news/is-ai-affecting-the-hiring-of-young-people-more-evidence-points-to-yes-126122200125_1.html",
+        "explainx.ai/blog/nfap-ai-engineering-year-end-report-22-8-us-compensation-premium-for-senior-ai-engineers-december-2026"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "section": "tech",
+      "title": "AMD Demonstrates 763-Billion-Parameter AI Model Running Locally on Ryzen AI Max PRO Hardware",
+      "urls": [
+        "amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
+        "dataconomy.com/2026/12/21/amd-runs-deepseeks-763b-ai-model-on-a-single-ryzen-chip"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "section": "staffing",
+      "title": "CoreSmart AI Launches AI Engineering Training Program in India as Job Descriptions Rewritten Around AI Skills",
+      "urls": [
+        "business-standard.com/content/press-releases-ani/coresmart-ai-launches-ai-courses-in-india-with-a-simple-test-what-can-you-build-126122201164_1.html"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "section": "staffing",
+      "title": "Circle8 Completes $173 Million Debt Restructuring, Exits General Staffing to Focus on Specialized IT Talent",
+      "urls": [
+        "ca.investing.com/news/stock-market-news/circle8-completes-173m-debt-restructuring-exits-lyneer-staffing-93CH-4985004",
+        "sec.gov/Archives/edgar/data/0001605888/000121390026124626/ea031381701ex99-1.htm"
+      ]
     }
   ],
-  "saved_at": "2026-12-21T16:48:53.476485"
+  "saved_at": "2026-12-22T14:56:39.271367"
 }
