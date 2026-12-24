@@ -834,7 +834,60 @@
         "analyticsinsight.net/tech-news/top-tech-news-today-semiconductor-trade-tensions-grow-hocco-raises-inr-460-crore-us-visa-costs-increase-zcash-beats-bitcoin",
         "businesstoday.in/nri/visa/story/h-1b-visa-hiring-foreign-workers-could-cost-us-firms-lakhs-heres-why-indian-professionals-should-watch-this-575301-2026-12-23"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "section": "tech",
+      "title": "Palo Alto Networks Acquires Terra Security for $550 Million to Strengthen AI Cybersecurity",
+      "urls": [
+        "calcalistech.com/ctechnews/article/cn64e4wv6",
+        "siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "section": "tech",
+      "title": "Intel Secures $16-22 Billion in Commitments from Chinese Tech Giants for AI Chips",
+      "urls": [
+        "qz.com/intel-china-ai-chip-commitments-bytedance-alibaba-tencent-122226",
+        "rte.ie/news/business/2026/1222/1603749-intel-wins-major-china-ai-chip-commitments"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "section": "tech",
+      "title": "Kubernetes 1.38 Released with Improved Container Runtime Support",
+      "urls": [
+        "hidekazu-konishi.com/entry/containerd_kubernetes_and_docker_engine_support_timeline.html",
+        "tecadmin.net/kubernetes-1-38-release-date-features"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "section": "tech",
+      "title": "US Employers Face Up to $55,000 Per H-1B Worker When Including Extensions and Green Card Sponsorship",
+      "urls": [
+        "english.newstrack.com/world-news/us-green-card-alert-h-1b-hiring-and-sponsorship-could-cost-employers-up-to-55000-per-worker-total-656161",
+        "trak.in/stories/us-h1b-hiring-costs-hit-rs-50-lakh-indian-techies-at-risk"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "section": "staffing",
+      "title": "Federal and State Authorities Intensify Scrutiny of H-1B Recruiters Over Fraud and Worker Exploitation",
+      "urls": [
+        "michaelrcronin.com/post/u-s-intensifies-scrutiny-of-h-1b-recruiters-amid-fraud-allegations"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "section": "staffing",
+      "title": "Infosys Employees Face Prolonged Bench Periods; Some Trained Since March 2026 Without Project Assignments",
+      "urls": [
+        "hrkatha.com/news/infosys-employees-reportedly-remain-on-bench-for-months-amid-limited-project-assignments",
+        "theworkersrights.com/infosys-bench-employees-1-lakh-exit-payment"
+      ]
     }
   ],
-  "saved_at": "2026-12-23T14:49:20.470087"
+  "saved_at": "2026-12-24T14:47:45.779500"
 }
