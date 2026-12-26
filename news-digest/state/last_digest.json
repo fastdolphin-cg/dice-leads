@@ -939,7 +939,59 @@
         "gogloby.com/insights/nearshoring-in-latin-america",
         "mexicobusiness.news/tech/news/why-mexican-tech-companies-are-nearshoring-latin-america"
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "section": "tech",
+      "title": "Cloudflare Open-Sources Infire: Rust-Based LLM Inference Engine Achieves 44% Faster Performance Than SGLang",
+      "urls": [
+        "fosspost.org/cloudflare-open-sources-its-rust-based-infire-ai-inference-engine",
+        "news.lavx.hu/article/cloudflare-open-sources-infire-after-reporting-44-faster-prefill-than-sglang"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "section": "tech",
+      "title": "Amazon Leads FY2026 H-1B Approvals with 6,035 Petitions; Google and Indian IT Firms Post Sharp Gains",
+      "urls": [
+        "businesstoday.in/nri/visa/story/amazon-tops-fy26-h-1b-approvals-google-infosys-tcs-post-sharp-gains-575720-2026-12-26",
+        "outlookindia.com/international/amazon-tops-h-1b-approvals-in-fy26-tcs-leads-indian-companies"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "section": "tech",
+      "title": "PaperCut Warns of AI-Generated Cyberattacks; Schedules Security Fixes for December 28",
+      "urls": [
+        "labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261226"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "section": "tech",
+      "title": "South Korea Customs Breach Exposes 860,000 Travelers' Data; AI-Powered Cyberattack Suspected",
+      "urls": [
+        "bytebrief.ai/brief/2026-12-26"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "section": "staffing",
+      "title": "Amazon Leads H-1B Hiring Among Major Tech Employers; 6,035 FY2026 Approvals Exceed Competitors by 173%",
+      "urls": [
+        "americanbazaaronline.com/2026/12/26/amazon-leads-h-1b-approvals-in-2026-as-infosys-sees-nearly-eightfold-jump-495448",
+        "particle.news/story/amazon-tops-fy2026-h1b-approvals-as-big-tech-and-indian-it-firms-see-sharp-swings"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "section": "staffing",
+      "title": "Tech Sector Layoffs Accelerate Year-End; December 2026 Cuts Exceed 10,000 Jobs Across Multiple Industries",
+      "urls": [
+        "masaischool.com/blog/tech-layoffs-2026-year-in-review-what-the-data-shows",
+        "workinsiders.com/layoffs/2026-12"
+      ]
     }
   ],
-  "saved_at": "2026-12-25T14:41:42.040062"
+  "saved_at": "2026-12-26T14:06:16.778835"
 }
