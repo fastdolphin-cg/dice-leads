@@ -991,7 +991,61 @@
         "masaischool.com/blog/tech-layoffs-2026-year-in-review-what-the-data-shows",
         "workinsiders.com/layoffs/2026-12"
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "section": "tech",
+      "title": "SK Hynix Begins Mass Production of HBM4E Memory for AI Accelerators",
+      "urls": [
+        "en.sedaily.com/business/2026/12/27/sk-hynix-starts-worlds-first-hbm4e-output-targeting-big",
+        "koreaherald.com/article/10980844"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "section": "tech",
+      "title": "CrowdStrike Acquires Zscaler in Record $43.9 Billion Cybersecurity Deal",
+      "urls": [
+        "infosecurity-magazine.com/news-features/ma-roundup-crowdstrike-record",
+        "sdxcentral.com/news/crowdstrike-to-acquire-zscaler-with-44b-bid-to-rival-palo-alto-networks"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "section": "tech",
+      "title": "AWS Launches South America (Chile) Region with $4 Billion Investment",
+      "urls": [
+        "aboutamazon.com/news/aws/aws-south-america-chile-region-launch",
+        "datacenterdynamics.com/en/news/aws-chile-cloud-region-now-generally-available"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "section": "tech",
+      "title": "SAP and AWS Post-Train Amazon Nova 2 Lite for Enterprise ABAP Programming Language",
+      "urls": [
+        "digestai.news/story/sap-post-trains-amazon-nova-2-lite-for-abap-and-enterprise-code",
+        "erpnews.com"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "section": "staffing",
+      "title": "Entry-Level Tech Hiring Contracts While Senior Roles Command Premiums",
+      "urls": [
+        "daily.dev/blog/is-being-a-software-developer-worth-it-2026",
+        "ziprecruiter.com/Salaries/Entry-Level-Software-Developer-Salary"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "section": "staffing",
+      "title": "Staffing Hours Surge 14% Post-Thanksgiving; 38% of Professionals Plan 2027 Job Searches",
+      "urls": [
+        "roleweek.com/weekly",
+        "staffinghub.com/news/staffinghub-brief-staffing-hours-turnover-ai-lawsuit-december-2026"
+      ]
     }
   ],
-  "saved_at": "2026-12-26T14:06:16.778835"
+  "saved_at": "2026-12-27T14:27:53.123784"
 }
