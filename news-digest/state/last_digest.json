@@ -1045,7 +1045,60 @@
         "roleweek.com/weekly",
         "staffinghub.com/news/staffinghub-brief-staffing-hours-turnover-ai-lawsuit-december-2026"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "section": "tech",
+      "title": "Coinbase Discloses $85.6 Million Christmas Day Deposit-Processing Bug Exploit",
+      "urls": [
+        "cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026",
+        "gbhackers.com/coinbase-confirms-christmas-day-exploit"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "section": "tech",
+      "title": "Ivanti Suspends All ITSM Cloud Environments Following AI-Driven Credential Theft Breach",
+      "urls": [
+        "labs.beazley.security/advisories/BSL-A1275",
+        "msspalert.com/brief/ivanti-suspends-cloud-services-following-ai-enabled-security-breach"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "section": "tech",
+      "title": "Global Immigration Crackdown: H-1B Registrations Drop 26.9% as Visa Costs Surge",
+      "urls": [
+        "business-standard.com/immigration/global-immigration-curbs-in-2026-work-visas-shrink-settlement-gets-harder-126122700010_1.html",
+        "thequint.com/news/breaking-news/amazon-google-infosys-lead-h1b-visa-approvals"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "section": "tech",
+      "title": "PaperCut Releases Patches for AI-Driven Zero-Day Exploits; NG/MF 26.0.8 and 25.0.15 Due December 28",
+      "urls": [
+        "tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities",
+        "thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "section": "staffing",
+      "title": "H-1B Registrations Plummet 38.5% for FY2027; Visa Curbs Tighten Amid Policy Changes",
+      "urls": [
+        "americanbazaaronline.com/2026/12/28/h-1b-in-2026-every-major-immigration-change-that-affected-indians-495526",
+        "siliconindia.com/news/general/us-visa-curbs-rattle-hyderabads-it-workforce-as-h1b-restrictions-tighten-and-hiring-slows-nid-243619-cid-1.html"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "section": "staffing",
+      "title": "H-1B Visa Stamping Backlog in India Extends Into 2027; Social Media Vetting Process Slows Consulate Interviews",
+      "urls": [
+        "nacionale.com/en/articles/why-cant-h1b-workers-get-visa-stamping-appointments-india-backlog-2027-travel"
+      ]
     }
   ],
-  "saved_at": "2026-12-27T14:27:53.123784"
+  "saved_at": "2026-12-28T17:41:56.190552"
 }
