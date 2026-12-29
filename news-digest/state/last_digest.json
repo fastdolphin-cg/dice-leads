@@ -1098,7 +1098,61 @@
       "urls": [
         "nacionale.com/en/articles/why-cant-h1b-workers-get-visa-stamping-appointments-india-backlog-2027-travel"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "section": "tech",
+      "title": "Critical Apache ActiveMQ WebSocket RCE Flaw Disclosed; Updates Required for Enterprises",
+      "urls": [
+        "thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+        "threatprotect.qualys.com/2026/12/28/apache-activemq-remote-code-execution-vulnerability-cve-2026-149118"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "section": "tech",
+      "title": "Kubernetes 1.35 Enters Maintenance Mode; Teams Must Upgrade Before End-of-Life",
+      "urls": [
+        "thecodew.com/2026/12/infrastructure-software-watch-december-29-2026.html",
+        "v1-36.docs.kubernetes.io/releases/1.35"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "section": "tech",
+      "title": "Databricks Launches Lakehouse Real-Time Serverless SQL Warehouse in Public Preview",
+      "urls": [
+        "docs.databricks.com/aws/en/release-notes/product/2026/december",
+        "radar.trulysovereign.com/items/c514a320-b7d0-4e57-bb60-74e8e825ee01"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "section": "tech",
+      "title": "Rogers Communications Discloses Second Data Breach of 2026 Affecting Internet and TV Customers",
+      "urls": [
+        "securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
+        "techradar.com/pro/security/rogers-tv-and-internet-customers-affected-by-major-data-breach"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "section": "staffing",
+      "title": "US Hiring Managers Remain Optimistic on 2027 Growth Despite Persistent Talent Shortages",
+      "urls": [
+        "prnewswire.com/news-releases/2027-hiring-forecast-84-of-us-hiring-managers-remain-positive-despite-persistent-talent-shortages-302975372.html"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "section": "staffing",
+      "title": "January 2027 US Visa Bulletin Advances Green Card Filing Dates for Indian IT Workers Across EB-1, EB-2, EB-3, and EB-5",
+      "urls": [
+        "business-standard.com/amp/immigration/us-visa-bulletin-indian-eb-5-green-card-filing-date-advances-by-a-year-126122900209_1.html",
+        "envoyglobal.com/news-alert/january-2027-visa-bulletin",
+        "wolfsdorf.com/january-2027-visa-bulletin"
+      ]
     }
   ],
-  "saved_at": "2026-12-28T17:41:56.190552"
+  "saved_at": "2026-12-29T15:47:30.207580"
 }
