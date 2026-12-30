@@ -1152,7 +1152,60 @@
         "envoyglobal.com/news-alert/january-2027-visa-bulletin",
         "wolfsdorf.com/january-2027-visa-bulletin"
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "section": "tech",
+      "title": "Mistral AI Discloses Vibe Sandbox Breach Affecting Coding Environments with GitHub Push Tokens at Risk",
+      "urls": [
+        "ciso.com.sa/news/mistral-ai-discloses-breach-of-vibe-sandboxes-advises-credential-rotation",
+        "esecurityplanet.com/threats/news-mistral-ai-vibe-sandbox-breach"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "section": "tech",
+      "title": "Citrix Endpoint Management Cloud Breach Exposes Customer Credentials via Known Apache Axis Flaw",
+      "urls": [
+        "bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach",
+        "securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "section": "tech",
+      "title": "AWS Bedrock Managed Agents for OpenAI Enters Preview; Cloud Providers Advance Enterprise AI Operations",
+      "urls": [
+        "riorundown.substack.com/p/ai-news-dec-29-2026-enterprise-ai"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "section": "tech",
+      "title": "India's Tech Workforce Growth Slows to 4.3% as Fresh Hiring Drops 13.5% in 2026",
+      "urls": [
+        "businesstoday.in/jobs/story/with-up-to-3-6-lakh-more-jobs-and-175-new-gccs-indias-tech-hiring-set-to-rebound-in-2027-576431-2026-12-30",
+        "newsminimalist.com/articles/indias-tech-workforce-additions-drop-13-5percent-to-257000-in-2026-quess-corp-f5c0240c"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "section": "staffing",
+      "title": "US Visa Stamping Crisis Persists; H-1B Interview Backlogs Push Appointments into 2027",
+      "urls": [
+        "hindustantimes.com/nri/visa/h-1b-visa-stamping-crisis-experts-advise-indian-workers-to-stay-in-us/story_a234567.html",
+        "newsminimalist.com/articles/h-1b-visa-stamping-crisis-experts-advise-indian-workers-to-stay-in-us-692ec1a0"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "section": "staffing",
+      "title": "Latin America Nearshoring Accelerates as Demand for AI and Cloud Specialists Surge; Salary Premiums Widen",
+      "urls": [
+        "remoteria.com/blog/nearshore-hiring-latin-america-guide-2026",
+        "try.nearshorebusinesssolutions.com/hubfs/2026%20Salary%20Guide%20Final.pdf"
+      ]
     }
   ],
-  "saved_at": "2026-12-29T15:47:30.207580"
+  "saved_at": "2026-12-30T15:00:34.459459"
 }
