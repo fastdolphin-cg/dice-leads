@@ -1205,7 +1205,62 @@
         "remoteria.com/blog/nearshore-hiring-latin-america-guide-2026",
         "try.nearshorebusinesssolutions.com/hubfs/2026%20Salary%20Guide%20Final.pdf"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "section": "tech",
+      "title": "Oracle Secures $15.7 Billion Broadcom Financing for OpenAI's Jalape\u00f1o Custom AI Chips",
+      "urls": [
+        "cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+        "finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "section": "tech",
+      "title": "Google Discloses Gemini 4 AI Model Code Theft in Christmas Cyberattack",
+      "urls": [
+        "npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+        "pbs.org/newshour/nation/google-says-hacker-stole-gemini-4-ai-code-in-christmas-intrusion"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "section": "tech",
+      "title": "Anthropic Demonstrates AI-Assisted CUDA-to-AMD Migration in Three Days",
+      "urls": [
+        "morningbeat.net/article/business/4870011/did-anthropic-just-say-checkmate-to-nvidia",
+        "riorundown.substack.com/p/ai-news-dec-30-2026-ai-security-governance"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "section": "tech",
+      "title": "Spring Boot 4.0 Reaches End-of-Life; Java Enterprise Development Accelerates AI and Container Support",
+      "urls": [
+        "beyondthestacknow.substack.com/p/java-weekly-news-roundup-dec-2226",
+        "jetbrains.com/lp/jam"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "section": "staffing",
+      "title": "Former Cognizant Manager Sues for H-1B Visa Discrimination Against Non-Indian Workers",
+      "urls": [
+        "immigration-analytics.com/2026/12/30/cognizant-h1b-lawsuit-title-vii",
+        "news.bloomberglaw.com/daily-labor-report/white-manager-claims-cognizant-technology-favors-h-1b-holders"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "section": "staffing",
+      "title": "H-1B Denial Rates Rise to 3.4% for Initial Employment in FY2026, NFAP Analysis Shows",
+      "urls": [
+        "immigration-analytics.com/2026/12/26/h-1b-approvals-fy2026-employers-denial-rates",
+        "nfap.com/wp-content/uploads/2026/12/H-1B-Petitions-and-Denial-Rates-in-FY-2026.NFAP-Policy-Brief.Dec-2026.pdf",
+        "rswebsols.com/news/increase-in-h-1b-denials-in-the-us-challenges-ahead-for-indian-workers-seeking-extensions-and-job-changes"
+      ]
     }
   ],
-  "saved_at": "2026-12-30T15:00:34.459459"
+  "saved_at": "2026-12-31T15:18:16.472511"
 }
