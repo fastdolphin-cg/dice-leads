@@ -1260,7 +1260,60 @@
         "nfap.com/wp-content/uploads/2026/12/H-1B-Petitions-and-Denial-Rates-in-FY-2026.NFAP-Policy-Brief.Dec-2026.pdf",
         "rswebsols.com/news/increase-in-h-1b-denials-in-the-us-challenges-ahead-for-indian-workers-seeking-extensions-and-job-changes"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "section": "tech",
+      "title": "AWS Momentum Carries Hyperscaler Lead in 2026; Stock Surges 19% on AI Capacity Boom",
+      "urls": [
+        "finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
+        "thecodew.com/2026/12/the-newsroom-december-31-2026.html"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "section": "tech",
+      "title": "Anthropic Foils Breach Attempts While Releasing Claude Opus 5.6, Sonnet 5.6 for Enterprise AI",
+      "urls": [
+        "aiaffairs.com/audio/2026-12-31",
+        "anthropic.com/news"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "section": "tech",
+      "title": "Nvidia-Backed Starcloud Wins FCC Approval for 88,000 Orbital Data Center Satellites",
+      "urls": [
+        "bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+        "docs.fcc.gov/public/attachments/DOC-428724A1.txt"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "section": "tech",
+      "title": "GitHub Patches Critical Actions Control Plane Security Flaw After Service Disruption",
+      "urls": [
+        "remio.ai/articles/github-actions-security-fix-disrupts-workflows",
+        "thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "section": "staffing",
+      "title": "Information Sector Layoffs Jump; H-1B Wage Floor Reaches 88th Percentile in Final DOL Rule",
+      "urls": [
+        "communicationstoday.co.in/tech-industry-sheds-2-27-lakh-jobs-in-2026-as-oracle-amazon-meta-cut-staff",
+        "immigration-analytics.com/2026/12/01/tech-layoffs-jolts-h-1b-grace-period"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "section": "staffing",
+      "title": "India Tech Job Openings Hit 132,000 for January 2027 as H-1B Wage Hikes and Offshoring Review Create Uncertainty",
+      "urls": [
+        "deccanherald.com/business/h-1b-visa-rules-and-us-offshoring-review-cloud-indias-tech-hiring-outlook-4270280"
+      ]
     }
   ],
-  "saved_at": "2026-12-31T15:18:16.472511"
+  "saved_at": "2027-01-01T15:46:28.127813"
 }
